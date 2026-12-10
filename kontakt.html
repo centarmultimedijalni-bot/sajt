@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="sr-Latn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kontakt | Multimedijalni Centar</title>
+<meta name="description" content="Kontaktirajte Multimedijalni centar za mlade.">
+<meta property="og:title" content="Kontakt | Multimedijalni Centar">
+<meta property="og:description" content="Kontaktirajte Multimedijalni centar za mlade.">
+<meta property="og:image" content="https://multimedijalni.com/img/neon-8.png">
+<link rel="icon" href="img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html"><img src="img/logo.png" alt="Multimedijalni Centar logo"></a>
+    <button class="menu-btn" aria-label="Meni" aria-expanded="false">☰</button>
+    <nav class="nav"><a href="index.html">Početna</a><a href="o-nama.html">O nama</a><a href="kreativnost.html">Kreativnost</a><a href="kontakt.html" aria-current="page">Kontakt</a><a href="print-e-flajer.html">Print e Flajer</a><a href="tap-x.html">TAP X</a></nav>
+  </div>
+</header>
+<main>
+
+<section class="section">
+ <div class="wrap split">
+  <div>
+   <h1>Kontaktirajte nas za više informacija</h1>
+   <p class="lead">Povežite se s nama i saznajte više o našim aktivnostima.</p>
+   <!-- Forma ide preko Formspree-a: zameni VAS_FORM_ID svojim ID-jem sa formspree.io -->
+   <form class="form" action="https://formspree.io/f/VAS_FORM_ID" method="POST">
+    <label>Ime i prezime<input type="text" name="ime"></label>
+    <label>Email adresa*<input type="email" name="email" required></label>
+    <label>Vaša poruka*<textarea name="poruka" rows="5" required></textarea></label>
+    <button class="btn" type="submit">Pošaljite vašu poruku</button>
+   </form>
+  </div>
+  <img class="rounded" src="img/logo-tekst.png" alt="Multimedijalni centar" loading="lazy">
+ </div>
+</section>
+<section class="section alt">
+ <div class="wrap split">
+  <div><h2>Lokacija</h2><p>Multimedijalni centar se nalazi na dve lokacije:</p>
+  <p><strong>Digitalne laboratorije:</strong> Beograd, Masarikova 5<br><strong>Administracija:</strong> Opovo, Borisa Kidriča BB<br><strong>Tel:</strong> <a href="tel:+38169688248">+381 69 688 248</a></p></div>
+  <iframe class="map" title="Mapa: Masarikova 5, Beograd" loading="lazy" src="https://maps.google.com/maps?q=Masarikova%205%2C%20Beograd&z=16&output=embed"></iframe>
+ </div>
+</section>
+<section class="section">
+ <div class="wrap">
+  <div class="grid three gallery-static"><img src="img/neon-8.png" alt="" loading="lazy"><img src="img/neon-2.png" alt="" loading="lazy"><img src="img/neon-9.png" alt="" loading="lazy"></div>
+  <div class="grid two" style="margin-top:2rem">
+   <div class="card"><h3>Multimedijalni centar za mlade</h3><p>Mesto gde mladi pronalaze inspiraciju kroz kreativnost, solidarnost i zajedništvo, oblikujući svetlu budućnost bez nasilja.</p></div>
+   <div class="card"><h3>Naša misija</h3><p>Kreativni laboratorij za mlade, sigurno mesto za izražavanje, umrežavanje i razvoj profesionalnih veština kroz savremene medije.</p></div>
+  </div>
+ </div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div><strong>NVO Multimedijalni Centar</strong><br>Matični br.: 28374739</div>
+    <div>Digitalne laboratorije: Beograd, Masarikova 5<br>Administracija: Opovo, Borisa Kidriča BB<br>Tel: <a href="tel:+38169688248">+381 69 688 248</a></div>
+    <nav class="footer-nav"><a href="index.html">Početna</a><a href="o-nama.html">O nama</a><a href="kreativnost.html">Kreativnost</a><a href="kontakt.html" aria-current="page">Kontakt</a><a href="print-e-flajer.html">Print e Flajer</a><a href="tap-x.html">TAP X</a></nav>
+  </div>
+  <p class="wrap copy">© <span id="y"></span> Multimedijalni centar za mlade</p>
+</footer>
+<canvas id="magic" aria-hidden="true"></canvas>
+<script src="js/main.js"></script>
+</body>
+</html>
